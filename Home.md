@@ -8,6 +8,6 @@ The best detective agency in Kolkata typically offers services such as backgroun
 Why Kolkata?
 
 Kolkata, known for its rich cultural heritage, is also home to a bustling commercial landscape that necessitates the need for detective services. The best detective agency in Kolkata understands the unique dynamics of the city, allowing them to conduct investigations that are both contextually relevant and efficient. Their knowledge of local laws and practices enables them to provide the most effective solutions.
-[text](https://avengerdetective.com)
+[Detective in Kolkata](https://avengerdetective.com)
 
 Choosing the right detective agency is crucial. The best detective agency in Kolkata combines professional expertise, local knowledge, and a commitment to client confidentiality. Whether you need to uncover the truth for personal or business reasons, these agencies are equipped to help you navigate your investigative journey with confidence.
